@@ -1,0 +1,25 @@
+{
+  "student_name": "Luis Felipe Grin",
+  "business_name": "Automalix",
+  "whatsapp_provider": "evolution",
+  "agent_name": "Assistente Automalix",
+  "agent_tone": "vendas",
+  "agent_port": 8781,
+  "student_phone": "5519982139314",
+  "phase_completed": 10,
+  "whatsapp_connected": true,
+  "evolution": {
+    "base_url": "http://localhost:8080",
+    "api_key": "EVOLUTION_API_KEY_AQUI",
+    "instance_name": "operacao-ia",
+    "connection_state": "open"
+  },
+  "email": {
+    "provider": "resend",
+    "api_key": "RESEND_API_KEY_AQUI",
+    "from_email": "onboarding@resend.dev",
+    "test_recipient": "luisfelipegrin@gmail.com"
+  },
+  "ai_provider": "anthropic",
+  "ai_api_key": "ANTHROPIC_API_KEY_AQUI"
+}
